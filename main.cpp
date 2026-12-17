@@ -4,6 +4,8 @@
 #include <iostream>
 #include <stdexcept>
 
+// Это я, Opagira
+
 int main() {
     try {
 
