@@ -5,6 +5,7 @@
 #include <stdexcept>
 
 // Это я, Opagira
+// А это я, TheIcePrince
 
 int main() {
     try {
