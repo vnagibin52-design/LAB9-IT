@@ -7,7 +7,7 @@
 // Это я, Opagira
 // А это я, TheIcePrince
 
-int main() {
+int main() { // Здесь был TheIcePrince
     try {
 
     SContainer<int> S;
